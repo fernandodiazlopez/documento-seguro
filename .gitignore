@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+salida_pruebas/
+build/
+dist/
+.pytest_cache/
+respaldo/
